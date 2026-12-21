@@ -87,15 +87,6 @@ A collection of practical high-performance computing experiments involving MPI, 
 
 ---
 
-## GitHub Activity
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Sumitcl7)](https://git.io/streak-stats)
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sumitcl7&show_icons=true&hide_border=true)](https://github.com/Sumitcl7)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sumitcl7&layout=compact&hide_border=true)](https://github.com/Sumitcl7)
-
----
 
 ## Connect With Me
 
